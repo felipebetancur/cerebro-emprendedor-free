@@ -1,4 +1,4 @@
-# 🧠 cerebro-emprendedor (Versión Free) — Sistema de control para emprendedores en Obsidian
+# 🧠 cerebro-emprendedor (Versión Free). Sistema de control para emprendedores en Obsidian
 
 Una suite ágil y adaptada para Obsidian, diseñada para ayudarte a mapear tu modelo de negocio tecnológico y liberar tu mente en el día a día utilizando archivos markdown, canvas y notas interconectadas.
 
